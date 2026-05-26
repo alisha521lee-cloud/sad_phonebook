@@ -1,7 +1,7 @@
 // ── Supabase 설정 ──────────────────────────────────────────────
 // Supabase 대시보드 > Project Settings > API 에서 복사하세요.
-const SUPABASE_URL  = 'YOUR_SUPABASE_URL';
-const SUPABASE_KEY  = 'YOUR_SUPABASE_ANON_KEY';
+const SUPABASE_URL  = 'https://ftjddjqkmzvhyoiqwjxk.supabase.co';
+const SUPABASE_KEY  = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ0amRkanFrbXp2aHlvaXF3anhrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzk3NjM2MTMsImV4cCI6MjA5NTMzOTYxM30.lyuesQy0wFs_EUKT16iMuDThYRGGp1v1lbTLkU8SJ0Y';
 // ───────────────────────────────────────────────────────────────
 
 const { createClient } = supabase;
